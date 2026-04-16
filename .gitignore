@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv
+venv/
+backend/venv
+env/
+ENV/
+.venv
+*.egg-info/
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+.vite/
+*.log
+npm-debug.log*
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Data & artifacts
+chroma_data/
+backend/chroma_data/
+cache.db
+*.db-journal
+
+# Document data — these contain client material, do not commit
+data/01_official_policies/*
+data/02_official_products/*
+data/03_industry_research/*
+!data/01_official_policies/.gitkeep
+!data/02_official_products/.gitkeep
+!data/03_industry_research/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Build
+build/
+*.egg
+
+# Logs
+logs/
+*.log
